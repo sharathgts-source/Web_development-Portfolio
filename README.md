@@ -21,3 +21,7 @@ Welcome to my Portfolio Website — a modern, responsive, and interactive web ap
 📱 Responsive Design: Optimized for mobile, tablet, and desktop devices.
 
 🌙 Modern UI: Minimal, clean, and professional interface with animations and transitions.
+
+
+
+<img width="1885" height="858" alt="image" src="https://github.com/user-attachments/assets/4a734cc3-4f22-459a-aa50-e97e78015afb" />
