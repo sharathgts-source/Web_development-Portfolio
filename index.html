@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+     <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width,
+        initual-scale=1.0">
+        <title>Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+        <body>
+            <div id="header">
+            <div class="container">
+                <nav>
+                    <img src="images/logo12.jpg" class="logo">
+                    <ul id="sidemenu">
+                        <li><a href="#header">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul> <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+                    <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+                </nav>
+                <div class="header-text">
+                    <p>Student</p>
+                    <h1>Hi, I'm <span>Sharath </span> <br> From Davanagere</h1>
+                </div>
+            </div>
+            </div>
+            <!-- /*-------about-------- -->
+<div id="about">
+    <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/newpro.jpg">
+            </div>
+             <div class="about-col-2">
+                <h1 class="sub-title">About me</h1>
+
+                <p>
+                    "I am an enthusiastic Electronics and communication Engineering student with interests in Web-Development, 
+                    Artificial intelligence, and software development. I have hands-on experience in html,css,javascript, data analysis using Python, Python and Java, 
+                    and have built projects like [Web pages on specific topics,spotify data analysis and hotel management system]. Alongside academics, I actively participate in sports and cultural activities, which help me develop leadership and communication skills. My ambition is to
+                     work on impactful projects that blend technology and creativity."
+                </p>
+                <div class="tab-titles">
+                <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                <p class="tab-links" onclick="opentab('Experience')">Experience</p>
+                <p class="tab-links" onclick="opentab('Education')">Education</p>
+               
+             </div>
+             <div class="tab-contents active-tab" id="skills">
+                <ul>
+                    <li><span>Designing Web</span><br>Full stack Web Development</li>
+                    <li><span>Python</span><br>Beginner level Projrcts</li>
+                    <li><span>Java</span><br>Basics</li>
+                
+                
+                </ul>
+                 </div>
+
+                 <div class="tab-contents" id="Experience">
+                <ul>
+                    <li><span>Fresher</span><br>Intern</li>
+                    <li><span>Basic Projects Building</span><br>Web-Design</li>
+                    <li><span></span><br></li>
+                
+                
+                </ul>
+                 </div>
+
+
+                 <div class="tab-contents" id="Education">
+                <ul>
+                    <li><span>Engineering</span><br>Electronics and Communication </li>
+                    <li><span>3rd Year</span><br></li>
+                    <li><span></span><br></li>
+                
+                
+                </ul>
+                 </div>
+             </div>
+
+        </div>
+    </div>
+
+</div>
+
+<!-- --------portfolio -->
+<div id="portfolio">
+    <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+            <div class="work">
+                <img src="images/pro3.jpg">
+                <div class="layer">
+                    <h3>Creator world webpage</h3>
+                    <p>
+                        The Page contains lots of information about the Dwaraka the 
+                        lost city of krishna's Kingdom
+                    </p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+             <div class="work">
+                <img src="images/pro4.jpg">
+                  <div class="layer">
+                    <h3>Spotify Data Analysis</h3>
+                    <p>
+                         analyzing and visualizing the Spotify's data using Python, focusing on fetching tracks, artists, and their numerical features, and exploring trends.
+                
+                    </p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+             <div class="work">
+                <img src="images/pro6.jpg">
+                  <div class="layer">
+                    <h3>Hotel Management system using Java</h3>
+                    <p>
+                        Our Hotel Management System offers a user-friendly and interactive platform to effectively manage various hotel operations such as room bookings, guest check-in/check-out, and room availability. With its intuitive interface and robust functionality, this system serves as a powerful tool for hotel managers, staff, and guests alike.
+                    </p>
+                    <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="btn">See more</a>
+
+    </div>
+</div>
+
+<!-- ----contact -->
+<div id="contact">
+    <div class="container">
+        <div class="row">
+            <div class="contact-left">
+                <h1 class="sub-title">Contact Me</h1>
+                <p> <i class="fa-solid fa-paper-plane"></i>contact@example.com</p>
+                <p> <i class="fa-solid fa-phone-volume"></i>7892590873</p>
+                <div class="social-icons">
+                    <a href=""><i class="fa-brands fa-facebook"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-linkedin"></i></a>
+                    <a href=""><i class="fa-brands fa-call"></i></a>
+
+                </div>
+                <a href="" download class="btn btn2">Download CV</a>
+            </div>
+             <div class="contact-right">
+                <form>
+                    <input type="text" name="Name" placeholder="Your Name" required>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                    <button type="submit" class="btn btn2">Submit</button>
+                </form>
+             </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p> Copyright  GTS.Made by<i class="fa-solid fa-heart"></i> sharath</p>
+    </div>
+</div> 
+
+<script>
+    var tablinks=document.getElementsByClassName("tab-links");
+    var tabcontents=document.getElementsByClassName("tab-contents");
+    function opentab(tabname){
+        for(tablink of tablinks){
+            tablink.classList.remove("active-link");
+        }
+        for(tabcontent of tabcontents){
+            tabcontent.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+            }
+</script>
+
+<script>
+    var sidemeu = document.getElementById("sidemenu");
+
+    function openmenu(){
+        sidemeu.style.right = "0";
+    }
+    function closemenu(){
+        sidemeu.style.right = "-200px";
+    }
+
+</script>
+
+
+        </body>
+
+</html>
